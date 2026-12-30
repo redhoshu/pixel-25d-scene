@@ -1,0 +1,7 @@
+interface:
+  display_name: "像素立体场景搭建"
+  short_description: "用正交相机+像素1:1投影做2.5D立体像素场景"
+  default_prompt: "使用 $pixel-25d-scene 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true

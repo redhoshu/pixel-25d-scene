@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "name": "canyon_garden",
+    "pitch_deg": 61.3,
+    "unit": "px",
+    "tile": 16
+  },
+  "surfaces": {
+    "grass": { "material": "opaque", "friction": 1.0, "light": null },
+    "stone": { "material": "opaque", "friction": 1.0, "light": null },
+    "water": { "material": "flow", "friction": 0.9, "light": null, "anim": "water_flow" },
+    "ice": { "material": "slippery", "friction": 0.15, "light": null, "anim": "ice_still" },
+    "lava": { "material": "flow", "friction": 0.8, "light": "warm", "anim": "lava_flow" }
+  },
+  "boxes": [
+    { "id": "ground", "x": 0, "z": 0, "w": 480, "d": 320, "y": 0, "h": 16, "surface": "grass" },
+    { "id": "plateau_L1", "x": 96, "z": 96, "w": 192, "d": 128, "y": 16, "h": 96, "surface": "grass" },
+
+    { "id": "step_1", "x": 128, "z": 48, "w": 128, "d": 8, "y": 16, "h": 16, "surface": "stone" },
+    { "id": "step_2", "x": 128, "z": 56, "w": 128, "d": 8, "y": 16, "h": 32, "surface": "stone" },
+    { "id": "step_3", "x": 128, "z": 64, "w": 128, "d": 8, "y": 16, "h": 48, "surface": "stone" },
+    { "id": "step_4", "x": 128, "z": 72, "w": 128, "d": 8, "y": 16, "h": 64, "surface": "stone" },
+    { "id": "step_5", "x": 128, "z": 80, "w": 128, "d": 8, "y": 16, "h": 80, "surface": "stone" },
+    { "id": "step_6", "x": 128, "z": 88, "w": 128, "d": 8, "y": 16, "h": 96, "surface": "stone" },
+
+    { "id": "pool", "x": 16, "z": 160, "w": 80, "d": 128, "y": 16, "h": 2, "surface": "water", "patch": true },
+    { "id": "bridge_deck", "x": 16, "z": 200, "w": 80, "d": 16, "y": 32, "h": 8, "surface": "stone" },
+
+    { "id": "pavilion_base", "x": 320, "z": 160, "w": 96, "d": 64, "y": 16, "h": 8, "surface": "stone" }
+  ],
+  "props": [
+    { "id": "waterfall", "kind": "fx", "x": 100, "z": 88, "w": 28, "d": 8, "y": 16, "h": 96, "surface": "water", "blocking": false },
+    { "id": "bridge_pillar_a", "kind": "pillar", "x": 20, "z": 204, "w": 8, "d": 8, "y": 16, "h": 16 },
+    { "id": "bridge_pillar_b", "kind": "pillar", "x": 84, "z": 204, "w": 8, "d": 8, "y": 16, "h": 16 },
+    { "id": "pavilion_roof", "kind": "building", "x": 336, "z": 168, "w": 64, "d": 48, "y": 24, "h": 64 },
+    { "id": "tree_a", "kind": "tree", "x": 40, "z": 64, "w": 24, "d": 24, "y": 16, "h": 40 },
+    { "id": "tree_b", "kind": "tree", "x": 240, "z": 40, "w": 24, "d": 24, "y": 16, "h": 40 },
+    { "id": "tree_c", "kind": "tree", "x": 400, "z": 256, "w": 24, "d": 24, "y": 16, "h": 40 },
+    { "id": "tree_d", "kind": "tree", "x": 160, "z": 240, "w": 24, "d": 24, "y": 16, "h": 40 }
+  ],
+  "entrances": [
+    { "id": "to_village", "x": 464, "z": 140, "w": 16, "d": 32, "y": 16, "to": "village" },
+    { "id": "to_cave", "x": 180, "z": 96, "w": 16, "d": 16, "y": 112, "to": "cave" }
+  ]
+}
